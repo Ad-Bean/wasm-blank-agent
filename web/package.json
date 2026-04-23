@@ -1,0 +1,28 @@
+{
+  "name": "wasm-blank-agent-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "transpile": "jco transpile ../agent.wasm -o lib/agent --name agent",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "run-agent": "node lib/run-agent.mjs"
+  },
+  "dependencies": {
+    "next": "^16.2.4",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@bytecodealliance/jco": "^1.19.0",
+    "@bytecodealliance/preview2-shim": "^0.17.9",
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}
